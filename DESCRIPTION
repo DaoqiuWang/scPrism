@@ -1,0 +1,32 @@
+Package: scPrism
+Title: Reproducible Graphics for Single-Cell Expression Data
+Version: 0.1.0
+Authors@R: person("Daoqiu", "Wang", role = c("aut", "cre"), email = "wangdaoqiu086@gmail.com")
+Description: Draws cell embeddings, expression summaries, cell-level tracks,
+    composition and marker effect plots with a common visual grammar. Supports
+    wide data frames and optional 'Seurat' objects. Provides deterministic
+    examples and group summaries for verifying the quantities shown in each plot.
+License: MIT + file LICENSE
+URL: https://github.com/DaoqiuWang/scPrism
+BugReports: https://github.com/DaoqiuWang/scPrism/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends: R (>= 4.1.0)
+Imports:
+    dplyr (>= 1.0.0),
+    ggplot2 (>= 3.5.0),
+    ggrepel,
+    grDevices,
+    grid,
+    patchwork (>= 1.2.0),
+    rlang,
+    scales,
+    stats,
+    utils,
+    withr
+Suggests:
+    Matrix,
+    SeuratObject (>= 4.1.0),
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+RoxygenNote: 7.3.3
