@@ -119,8 +119,8 @@ expression_summary(cells, panel, input_scale = "log1p", transform = "mean")
 | 按细胞顺序绘制表达轨迹和热图 | `expression_tracks()` |
 | 生成示例数据，设置颜色和主题 | `sc_demo()`、`prism_palette()`、`theme_prism()` |
 
-## 来源与维护
+## 开发与维护
 
-从 [scMarkerViz 0.1.1](https://github.com/DaoqiuWang/scMarkerViz) 延续 marker 数据校验、排布、标签和测试。选题参考了 [scRNAtoolVis](https://github.com/junjunlab/scRNAtoolVis) 的绘图场景。scPrism 使用独立的函数接口和绘图实现。许可信息在 `LICENSE` 和 `inst/NOTICE` 中。示例数据为模拟数据，包内不含上游对象。
+scPrism 的多组 marker 绘图沿用了 [scMarkerViz 0.1.1](https://github.com/DaoqiuWang/scMarkerViz) 的数据校验、点位排布、标签选择和相关测试。包内的 14 个示例均使用 `sc_demo()` 生成的模拟数据。许可信息见 [LICENSE](LICENSE) 和 [NOTICE](inst/NOTICE)。
 
 开发时进入源码目录，执行 `roxygen2::roxygenise()` 更新帮助，`testthat::test_local()` 运行测试。建议在上级目录用 `R CMD build scPrism` 和 `R CMD check --no-manual scPrism_0.1.0.tar.gz` 复核。
